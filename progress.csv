@@ -1,2 +1,3 @@
-time_utc,name,trophies,highest_trophies,exp_level,victories_3v3,ranked_elo
-2026-11-15T15:29:02+00:00,❤Gurtej31❤,69194,69194,262,10823,4370
+time_utc,name,trophies,trophy_change,new_battles,wins,losses,win_rate_pct,highest_trophies,exp_level,victories_3v3,ranked_elo
+2026-11-15T15:29:02+00:00,❤Gurtej31❤,69194,,,,,,69194,262,10823,4370
+2026-11-15T15:38:17+00:00,❤Gurtej31❤,69194,0,0,0,0,,69194,262,10823,4370
