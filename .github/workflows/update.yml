@@ -1,7 +1,7 @@
 name: Update Brawl progress
 on:
   schedule:
-        - cron: "0 */8 * * *"   # every 8 hours: 8am, 4pm, 12am Malaysia time
+  - cron: "0 */8 * * *"   # every 8 hours: 8am, 4pm, 12am Malaysia time
   workflow_dispatch: {}      # lets you run it manually from the Actions tab
 permissions:
   contents: write
@@ -20,6 +20,6 @@ jobs:
         run: |
           git config user.name "progress-bot"
           git config user.email "progress-bot@users.noreply.github.com"
-          git add progress.csv
+          git add progress.csv battles.csv
           git commit -m "Log progress" || echo "nothing to commit"
           git push
